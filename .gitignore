@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Editor settings
+.vscode/
+
+# Maven build output
+/target/
+
+# Runtime data and logs
+*.dat
+generated_bills/
+hotel_log.txt
+
+# Generated documents
+*.pdf
+
+# Java artifacts
+*.class
